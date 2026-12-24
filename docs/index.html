@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privatlivspolitik / Privacy Policy – NurseryPilot</title>
+  <title>Privacy Policy / Privatlivspolitik – NurseryPilot</title>
   <style>
     :root { color-scheme: light; }
     body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #1d2a20; background: #f4f1e8; }
@@ -25,63 +25,26 @@
 <body>
 <header>
   <div class="inner">
-    <h1>Privatlivspolitik / Privacy Policy</h1>
-    <p class="meta">NurseryPilot · Pakke / package: <code>dk.gartneri.oversigt</code> · Gældende fra / Effective: 24 December 2026</p>
+    <h1>Privacy Policy / Privatlivspolitik</h1>
+    <p class="meta">NurseryPilot · Package: <code>dk.gartneri.oversigt</code> · Effective: 24 December 2026</p>
   </div>
 </header>
 <main>
   <div class="summary">
-    <p><strong>Kort fortalt:</strong> Appen har ingen konto, ingen reklamer, ingen analyser/sporing og ingen server hos udvikleren. Dine produktionsdata ligger som udgangspunkt kun på din enhed. Data forlader kun enheden, hvis du selv slår en valgfri funktion til (Google Sheets-sync, Google Drive-backup, deling/eksport), og data går i så fald direkte til den destination, du selv vælger. I testversioner til lukket test bruges desuden TwelveTesters SDK til at bekræfte testdeltagelse; det fjernes igen før produktion.</p>
     <p><strong>In short:</strong> The app has no account, no ads, no analytics/tracking and no developer-operated server. Your production data stays on your device by default. Data leaves the device only when you enable an optional feature (Google Sheets sync, Google Drive backup, sharing/export), and it then goes directly to the destination you choose. Test builds for closed testing also use the TwelveTesters SDK to verify test participation; it is removed again before production.</p>
+    <p><strong>Kort fortalt:</strong> Appen har ingen konto, ingen reklamer, ingen analyser/sporing og ingen server hos udvikleren. Dine produktionsdata ligger som udgangspunkt kun på din enhed. Data forlader kun enheden, hvis du selv slår en valgfri funktion til (Google Sheets-sync, Google Drive-backup, deling/eksport), og data går i så fald direkte til den destination, du selv vælger. I testversioner til lukket test bruges desuden TwelveTesters SDK til at bekræfte testdeltagelse; det fjernes igen før produktion.</p>
   </div>
 
-  <h2>1. Dataansvarlig / Data controller</h2>
-  <p>Udvikler og dataansvarlig / Developer and data controller: <strong>Allan Persson</strong>, Danmark.<br>
-  Kontakt / Contact: <a href="mailto:kontakt@allanpersson.dk">kontakt@allanpersson.dk</a></p>
+  <h2>1. Data controller</h2>
+  <p>Developer and data controller: <strong>Allan Persson</strong>, Denmark.<br>
+  Contact: <a href="mailto:kontakt@allanpersson.dk">kontakt@allanpersson.dk</a></p>
 
-  <h2>2. Dansk</h2>
+  <h2>2. English</h2>
 
-  <h3>2.1 Data, som appen gemmer på din enhed</h3>
-  <p>Når du bruger appen, gemmes dine registreringer lokalt i appens lager på enheden. Det omfatter fx dage, baner, felter, sorter, plantetyper, farver, antal, A2-estimater, udvikling, klar-datoer, jobnumre, arkiv, buffer, layoutvalg og sprogvalg. Disse data sendes ikke til udvikleren og ligger ikke på en server, som udvikleren driver.</p>
-
-  <h3>2.2 Valgfrie funktioner, hvor data kan forlade enheden</h3>
-  <ul>
-    <li><strong>Google Sheets-sync (valgfri, slået fra som standard):</strong> Hvis du indsætter din egen Google Apps Script-webapp-URL og adgangskode og slår sync til, sender appen dine data over HTTPS direkte til den URL, du har angivet. Modtageren er typisk dit eget Google Sheets-dokument via dit eget Apps Script. Udvikleren modtager ikke data og har ikke adgang til dit ark eller din adgangskode.</li>
-    <li><strong>Google Drive-backup (valgfri, slået fra som standard):</strong> Hvis du vælger en mappe via Android-filvælgeren, skriver appen en backupfil (JSON) til den mappe, du har valgt. Mappen kan ligge i Google Drive eller et andet sted, som enheden giver adgang til. Udvikleren modtager ikke backupfilen.</li>
-    <li><strong>Eksport, deling og upload:</strong> Når du selv vælger at eksportere PNG/PDF/CSV eller dele en fil, oprettes filen lokalt og sendes kun til den app eller destination, du vælger i telefonens delingsmenu eller filvælger. Ved upload til Google Drive sker det via din egen Google Sheets-forbindelse.</li>
-    <li><strong>Import af CSV/backup:</strong> Filer, du vælger at importere, læses kun lokalt på enheden og uploades ikke til udvikleren.</li>
-    <li><strong>Import fra billede (OCR):</strong> Billeder, du vælger at importere, læses på enheden med Google ML Kit Text Recognition (on-device OCR). Appen uploader ikke billeder til udvikleren og gemmer ikke billederne efter behandlingen. Google ML Kit er en del af appens behandling på enheden; se Googles privatlivspolitik for oplysninger om Google-tjenester.</li>
-    <li><strong>Baggrundssynkronisering:</strong> Mens Google Sheets-sync eller Google Drive-upload kører, viser appen en statusnotifikation og holder processen i gang, så jobbet kan fortsætte, selv om skærmen slukkes, eller appen ligger i baggrunden. Servicen stopper automatisk, når jobbet er færdigt. Den bruges ikke til andet.</li>
-    <li><strong>Live samarbejde (valgfrit, slået fra som standard):</strong> Hvis du slår <em>Del med kollegaer</em> til, gemmes ændringer i skjulte ark i det Google Sheets-dokument, som din Apps Script-forbindelse peger på, så flere kollegaer med samme web-app-URL og adgangskode kan arbejde samtidig. Data ligger fortsat i din egen Google-konto; udvikleren modtager dem ikke. Alle, der har URL og adgangskode, kan læse og ændre de fælles data.</li>
-    <li><strong>TwelveTesters SDK (kun i lukket test):</strong> I testversioner, der deles i lukket test via Google Play, indeholder appen TwelveTesters Android SDK for at bekræfte, at testdeltagere har brugt appen. SDK'et sender via HTTPS et tilfældigt testertoken, daglig brugstid i appen (sekunder), enhedsoplysninger (producent, model, Android-version, API-niveau og enhedstype), appens pakkenavn, den installerende app-butik og enhedens tidszone til TwelveTesters. Oplysningerne bruges kun til at verificere testdeltagelse, sælges ikke og deles ikke med tredjeparter til markedsføring. SDK'et indsamler ikke reklame-ID, IMEI, kontakter, placering, skærmbilleder eller oplysninger om andre apps. Testdeltagere kan anmode om sletning af deres TwelveTesters-data på https://twelvetesters.com/account-deletion. SDK'et fjernes igen før en produktionsudgivelse. Se TwelveTesters' privatlivspolitik på https://twelvetesters.com/privacy.</li>
-  </ul>
-
-  <h3>2.3 Tilladelser</h3>
-  <p>Appen bruger netværkstilladelserne <code>INTERNET</code> og <code>ACCESS_NETWORK_STATE</code> til den valgfrie Google Sheets-sync og Drive-upload samt til at kontrollere netværksforbindelsen. Til baggrundssynkronisering bruges <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>WAKE_LOCK</code> og <code>POST_NOTIFICATIONS</code> (statusnotifikation, mens et job kører). Adgang til filer og billeder sker via Androids systemvælger. Appen beder ikke om adgang til placering, kontakter, mikrofon, kamera eller reklame-ID.</p>
-
-  <h3>2.4 Ingen reklamer, analyser eller sporing</h3>
-  <p>Appen indeholder ikke reklamer, analyseværktøjer, sporing, cookies til markedsføring eller tredjeparts-SDK'er til disse formål. I testversioner til lukket test bruges dog TwelveTesters SDK til at bekræfte testdeltagelse (se afsnit 2); det bruges ikke til reklamer, analyser eller sporing og fjernes før produktion. Udvikleren sælger ikke data og deler ikke data med tredjeparter til markedsføring.</p>
-
-  <h3>2.5 Opbevaring og sletning</h3>
-  <p>Data ligger på enheden, indtil du sletter dem i appen via <strong>Menu → Slet alle data</strong>, rydder appens data i Android-indstillingerne eller afinstallerer appen. Kopier, som du selv har eksporteret eller gemt i Google Sheets/Google Drive, administreres af dig i de pågældende tjenester. Udvikleren har ingen data at slette, fordi udvikleren ikke modtager eller opbevarer dine data. Data fra TwelveTesters SDK håndteres af TwelveTesters og kan slettes via https://twelvetesters.com/account-deletion.</p>
-
-  <h3>2.6 Sikkerhed</h3>
-  <p>Data på enheden er beskyttet af enhedens og Android-systemets sikkerhed. Valgfri sync kræver HTTPS og bruger signerede kald i det medfølgende Apps Script. Ingen metode er 100 % sikker; beskyt din enhed og dine adgangskoder.</p>
-
-  <h3>2.7 Børn</h3>
-  <p>Appen er et værktøj til gartnerier og erhvervsbrugere inden for planteproduktion og er ikke rettet mod børn.</p>
-
-  <h3>2.8 Ændringer</h3>
-  <p>Denne politik kan opdateres, hvis appens funktioner ændrer sig. Den aktuelle version vil være tilgængelig på denne side med angivet gældende dato.</p>
-
-  <hr>
-
-  <h2>3. English</h2>
-
-  <h3>3.1 Data stored on your device</h3>
+  <h3>2.1 Data stored on your device</h3>
   <p>When you use the app, your entries are stored locally in the app's storage on your device. This includes days, tables, fields, sorts, plant types, colours, quantities, A2 estimates, development, ready dates, job numbers, archive, buffer, layout settings and language settings. This data is not sent to the developer and is not stored on any server operated by the developer.</p>
 
-  <h3>3.2 Optional features that may send data off the device</h3>
+  <h3>2.2 Optional features that may send data off the device</h3>
   <ul>
     <li><strong>Google Sheets sync (optional, off by default):</strong> If you enter your own Google Apps Script web app URL and password and enable sync, the app sends your data over HTTPS directly to the URL you provided. The recipient is typically your own Google Sheets document through your own Apps Script. The developer does not receive the data and has no access to your sheet or password.</li>
     <li><strong>Google Drive backup (optional, off by default):</strong> If you choose a folder through Android's file picker, the app writes a JSON backup file to that folder. The folder may be in Google Drive or another location your device can access. The developer does not receive the backup file.</li>
@@ -93,26 +56,63 @@
     <li><strong>TwelveTesters SDK (closed testing only):</strong> In test builds shared through Google Play closed testing, the app includes the TwelveTesters Android SDK to verify that testers have used the app. The SDK sends a random tester token, daily time spent in the app (seconds), device details (manufacturer, model, Android version, API level and device type), the app package name, the installing app store and the device time zone to TwelveTesters over HTTPS. This information is used only to verify test participation, is not sold and is not shared with third parties for marketing. The SDK does not collect advertising IDs, IMEI, contacts, location, screenshots or information about other apps. Testers can request deletion of their TwelveTesters data at https://twelvetesters.com/account-deletion. The SDK is removed again before a production release. See TwelveTesters' privacy policy at https://twelvetesters.com/privacy.</li>
   </ul>
 
-  <h3>3.3 Permissions</h3>
+  <h3>2.3 Permissions</h3>
   <p>The app uses the network permissions <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> for optional Google Sheets sync and Drive upload and to check network connectivity. Background sync uses <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>WAKE_LOCK</code> and <code>POST_NOTIFICATIONS</code> (status notification while a job is running). File and image access is handled through Android's system pickers. The app does not request location, contacts, microphone, camera or advertising ID access.</p>
 
-  <h3>3.4 No ads, analytics or tracking</h3>
-  <p>The app contains no advertisements, analytics tools, tracking, marketing cookies or third-party SDKs for those purposes. In test builds for closed testing, the TwelveTesters SDK is used to verify test participation (see section 2); it is not used for advertising, analytics or tracking and is removed before production. The developer does not sell or share data with third parties for marketing.</p>
+  <h3>2.4 No ads, analytics or tracking</h3>
+  <p>The app contains no advertisements, analytics tools, tracking, marketing cookies or third-party SDKs for those purposes. In test builds for closed testing, the TwelveTesters SDK is used to verify test participation (see section 2.2); it is not used for advertising, analytics or tracking and is removed before production. The developer does not sell or share data with third parties for marketing.</p>
 
-  <h3>3.5 Retention and deletion</h3>
+  <h3>2.5 Retention and deletion</h3>
   <p>Data remains on the device until you delete it in the app via <strong>Menu → Delete all data</strong>, clear the app's data in Android settings, or uninstall the app. Copies you have exported or saved in Google Sheets/Google Drive are controlled by you in those services. The developer has no data to delete because the developer does not receive or store your data. Data from the TwelveTesters SDK is handled by TwelveTesters and can be deleted via https://twelvetesters.com/account-deletion.</p>
 
-  <h3>3.6 Security</h3>
+  <h3>2.6 Security</h3>
   <p>Data on the device is protected by the device and Android platform security. Optional sync requires HTTPS and uses signed requests in the included Apps Script. No method is 100% secure; protect your device and passwords.</p>
 
-  <h3>3.7 Children</h3>
+  <h3>2.7 Children</h3>
   <p>The app is a tool for growers and horticultural production businesses and is not directed to children.</p>
 
-  <h3>3.8 Changes</h3>
+  <h3>2.8 Changes</h3>
   <p>This policy may be updated if the app's features change. The current version will be available on this page with its effective date.</p>
 
+  <hr>
+
+  <h2>3. Dansk</h2>
+
+  <h3>3.1 Data, som appen gemmer på din enhed</h3>
+  <p>Når du bruger appen, gemmes dine registreringer lokalt i appens lager på enheden. Det omfatter fx dage, baner, felter, sorter, plantetyper, farver, antal, A2-estimater, udvikling, klar-datoer, jobnumre, arkiv, buffer, layoutvalg og sprogvalg. Disse data sendes ikke til udvikleren og ligger ikke på en server, som udvikleren driver.</p>
+
+  <h3>3.2 Valgfrie funktioner, hvor data kan forlade enheden</h3>
+  <ul>
+    <li><strong>Google Sheets-sync (valgfri, slået fra som standard):</strong> Hvis du indsætter din egen Google Apps Script-webapp-URL og adgangskode og slår sync til, sender appen dine data over HTTPS direkte til den URL, du har angivet. Modtageren er typisk dit eget Google Sheets-dokument via dit eget Apps Script. Udvikleren modtager ikke data og har ikke adgang til dit ark eller din adgangskode.</li>
+    <li><strong>Google Drive-backup (valgfri, slået fra som standard):</strong> Hvis du vælger en mappe via Android-filvælgeren, skriver appen en backupfil (JSON) til den mappe, du har valgt. Mappen kan ligge i Google Drive eller et andet sted, som enheden giver adgang til. Udvikleren modtager ikke backupfilen.</li>
+    <li><strong>Eksport, deling og upload:</strong> Når du selv vælger at eksportere PNG/PDF/CSV eller dele en fil, oprettes filen lokalt og sendes kun til den app eller destination, du vælger i telefonens delingsmenu eller filvælger. Ved upload til Google Drive sker det via din egen Google Sheets-forbindelse.</li>
+    <li><strong>Import af CSV/backup:</strong> Filer, du vælger at importere, læses kun lokalt på enheden og uploades ikke til udvikleren.</li>
+    <li><strong>Import fra billede (OCR):</strong> Billeder, du vælger at importere, læses på enheden med Google ML Kit Text Recognition (on-device OCR). Appen uploader ikke billeder til udvikleren og gemmer ikke billederne efter behandlingen. Google ML Kit er en del af appens behandling på enheden; se Googles privatlivspolitik for oplysninger om Google-tjenester.</li>
+    <li><strong>Baggrundssynkronisering:</strong> Mens Google Sheets-sync eller Google Drive-upload kører, viser appen en statusnotifikation og holder processen i gang, så jobbet kan fortsætte, selv om skærmen slukkes, eller appen ligger i baggrunden. Servicen stopper automatisk, når jobbet er færdigt. Den bruges ikke til andet.</li>
+    <li><strong>Live samarbejde (valgfrit, slået fra som standard):</strong> Hvis du slår <em>Del med kollegaer</em> til, gemmes ændringer i skjulte ark i det Google Sheets-dokument, som din Apps Script-forbindelse peger på, så flere kollegaer med samme web-app-URL og adgangskode kan arbejde samtidig. Data ligger fortsat i din egen Google-konto; udvikleren modtager dem ikke. Alle, der har URL og adgangskode, kan læse og ændre de fælles data.</li>
+    <li><strong>TwelveTesters SDK (kun i lukket test):</strong> I testversioner, der deles i lukket test via Google Play, indeholder appen TwelveTesters Android SDK for at bekræfte, at testdeltagere har brugt appen. SDK'et sender via HTTPS et tilfældigt testertoken, daglig brugstid i appen (sekunder), enhedsoplysninger (producent, model, Android-version, API-niveau og enhedstype), appens pakkenavn, den installerende app-butik og enhedens tidszone til TwelveTesters. Oplysningerne bruges kun til at verificere testdeltagelse, sælges ikke og deles ikke med tredjeparter til markedsføring. SDK'et indsamler ikke reklame-ID, IMEI, kontakter, placering, skærmbilleder eller oplysninger om andre apps. Testdeltagere kan anmode om sletning af deres TwelveTesters-data på https://twelvetesters.com/account-deletion. SDK'et fjernes igen før en produktionsudgivelse. Se TwelveTesters' privatlivspolitik på https://twelvetesters.com/privacy.</li>
+  </ul>
+
+  <h3>3.3 Tilladelser</h3>
+  <p>Appen bruger netværkstilladelserne <code>INTERNET</code> og <code>ACCESS_NETWORK_STATE</code> til den valgfrie Google Sheets-sync og Drive-upload samt til at kontrollere netværksforbindelsen. Til baggrundssynkronisering bruges <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>WAKE_LOCK</code> og <code>POST_NOTIFICATIONS</code> (statusnotifikation, mens et job kører). Adgang til filer og billeder sker via Androids systemvælger. Appen beder ikke om adgang til placering, kontakter, mikrofon, kamera eller reklame-ID.</p>
+
+  <h3>3.4 Ingen reklamer, analyser eller sporing</h3>
+  <p>Appen indeholder ikke reklamer, analyseværktøjer, sporing, cookies til markedsføring eller tredjeparts-SDK'er til disse formål. I testversioner til lukket test bruges dog TwelveTesters SDK til at bekræfte testdeltagelse (se afsnit 3.2); det bruges ikke til reklamer, analyser eller sporing og fjernes før produktion. Udvikleren sælger ikke data og deler ikke data med tredjeparter til markedsføring.</p>
+
+  <h3>3.5 Opbevaring og sletning</h3>
+  <p>Data ligger på enheden, indtil du sletter dem i appen via <strong>Menu → Slet alle data</strong>, rydder appens data i Android-indstillingerne eller afinstallerer appen. Kopier, som du selv har eksporteret eller gemt i Google Sheets/Google Drive, administreres af dig i de pågældende tjenester. Udvikleren har ingen data at slette, fordi udvikleren ikke modtager eller opbevarer dine data. Data fra TwelveTesters SDK håndteres af TwelveTesters og kan slettes via https://twelvetesters.com/account-deletion.</p>
+
+  <h3>3.6 Sikkerhed</h3>
+  <p>Data på enheden er beskyttet af enhedens og Android-systemets sikkerhed. Valgfri sync kræver HTTPS og bruger signerede kald i det medfølgende Apps Script. Ingen metode er 100 % sikker; beskyt din enhed og dine adgangskoder.</p>
+
+  <h3>3.7 Børn</h3>
+  <p>Appen er et værktøj til gartnerier og erhvervsbrugere inden for planteproduktion og er ikke rettet mod børn.</p>
+
+  <h3>3.8 Ændringer</h3>
+  <p>Denne politik kan opdateres, hvis appens funktioner ændrer sig. Den aktuelle version vil være tilgængelig på denne side med angivet gældende dato.</p>
+
   <footer>
-    <p>NurseryPilot · Privacy policy version 1.1 · 24 December 2026</p>
+    <p>NurseryPilot · Privacy policy version 1.2 · 24 December 2026</p>
   </footer>
 </main>
 </body>
